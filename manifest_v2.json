@@ -1,0 +1,61 @@
+{
+  "item": {
+    "id": "com.ririxiang.band",
+    "restype": "quick_app",
+    "name": "日日想-与智慧连通",
+    "description": "日日想把 1325 条哲理箴言装进腕上的窄长屏——从《论语》《道德经》《菜根谭》《围炉夜话》《格言联璧》等经典，到鲁迅、泰戈尔、罗素、爱因斯坦等中外名言，每一句都经过挑选，适合在小屏上完整阅读。",
+    "preview": [
+      "media/2036.png",
+      "media/2038.png",
+      "media/2037.png",
+      "media/2035.png"
+    ],
+    "icon": "media/2039.png",
+    "cover": "media/2042.png",
+    "author": [
+      {
+        "name": "KuliterBox",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.3.0",
+      "file_name": "downloads/com.ririxiang.band.debug.1.3.0.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
